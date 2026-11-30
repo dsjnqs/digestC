@@ -1,11 +1,11 @@
-# Daily Digest - 2026-11-29
+# Daily Digest - 2026-11-30
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**mesocarp** *(noun)* - The middle layer of the pericarp of a fruit. In many fruits such as drupes and tomatoes, the mesocarp is fleshy
+**daunts** *(verb)* - To discourage, intimidate.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Two-thirds of the world`s eggplant is grown in New Jersey.  
+If a rooster can`t fully extend its neck, it can`t crow.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Two-thirds of the world`s eggplant is grown in New Jersey.  
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"My definition of success is control." - Kenneth Branagh
+"One never does wrong by doing right." - Norman Vincent Peale
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,15 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg](https://upload.wikimedia.org/wikipedia/commons/f/fb/Poplar_Sunset_Douar_Chiker_Morocco_Nov25_A7CR_09360.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg](https://upload.wikimedia.org/wikipedia/commons/4/44/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Poplar Sunset Douar Chiker Morocco Nov25 A7CR 09360.jpg**
+**Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated.jpg**
 
-This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.
-
-
-
-Please do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.
+Napoleon Sarony / Adam Cuerden
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +45,8 @@ Please do not upload an edited image here without consulting me.  I would like t
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Japanese Anime & Manga - hard]** The "To Love-Ru" Manga was started in what year?
-> Answer: ||2006||
+**[Entertainment: Video Games - easy]** In Night In The Woods, where does Gregg work?
+> Answer: ||Snack Falcon||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -67,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-11-29T15:07:53Z UTC_
+_Last updated: 2026-11-30T18:27:49Z UTC_
