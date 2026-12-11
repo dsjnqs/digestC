@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-10
+# Daily Digest - 2026-12-11
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**creel** *(noun)* - An osier basket, such as anglers use to hold fish.
+**humorlessnesses** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-3.6 cans of Spam are consumed each second.
+It's impossible to sneeze with your eyes open.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ _Something true, interesting, or surprising._
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"It's much better to do good in a way that no one knows anything about it." - Leo Tolstoy
+"Nothing is really work unless you would rather be doing something else." - James Matthew Barrie
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,15 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg](https://upload.wikimedia.org/wikipedia/commons/c/c5/Vegetables_Tea_Fields_Nilgiris_Nov25_A7CR_09820-4_HDR1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Ou-Line-Series701-N12.jpg](https://upload.wikimedia.org/wikipedia/commons/8/83/Ou-Line-Series701-N12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Vegetables Tea Fields Nilgiris Nov25 A7CR 09820-4 HDR1.jpg**
+**Ou-Line-Series701-N12.jpg**
 
-This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.
-
-
-
-Please do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.
+MaedaAkihiko
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -49,8 +45,8 @@ Please do not upload an edited image here without consulting me.  I would like t
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[General Knowledge - medium]** Which Italian automobile manufacturer gained majority control of U.S. automobile manufacturer Chrysler in 2011?
-> Answer: ||Fiat||
+**[Entertainment: Film - medium]** The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?
+> Answer: ||Mining gear||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -67,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-10T21:59:24Z UTC_
+_Last updated: 2026-12-11T22:55:24Z UTC_
