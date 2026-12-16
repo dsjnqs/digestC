@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-15
+# Daily Digest - 2026-12-16
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**evildoing** - (definition lookup failed: HTTP error response)
+**newsstand** *(noun)* - An open stall, often on a street, where newspapers and magazines are on sale to the public
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,9 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Honey never spoils - archaeologists have found 3,000-year-old edible honey in Egyptian tombs.
-
-_(Live lookup failed: SSL connect error - showing a fallback fact.)_
+Your ribs move about 5 million times a year, every time you breathe!
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -25,7 +23,7 @@ _(Live lookup failed: SSL connect error - showing a fallback fact.)_
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"You are not only responsible for what you say, but also for what you do not say." - Martin Luther
+"A dream you dream alone is only a dream. A dream you dream together is reality." - Yoko Ono
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -34,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Ice tube.jpg](https://upload.wikimedia.org/wikipedia/commons/a/ac/Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d1/Common_tree_snake_%28Dendrelaphis_punctulatus%29_Daintree_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Ice tube.jpg**
+**Common tree snake (Dendrelaphis punctulatus) Daintree 4.jpg**
 
-Erwan AMICE
+Charles J. Sharp
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -47,8 +45,8 @@ Erwan AMICE
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Comics - hard]** Better known by his nickname Logan, what is Wolverine's birth name?
-> Answer: ||James Howlett||
+**[Entertainment: Video Games - hard]** In "Call Of Duty: Zombies", which weapon does NOT deal any damage?
+> Answer: ||31-79 JGb215||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -65,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-15T00:39:35Z UTC_
+_Last updated: 2026-12-16T01:56:19Z UTC_
