@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-18
+# Daily Digest - 2026-12-19
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**beams** *(noun)* - Any large piece of timber or iron long in proportion to its thickness, and prepared for use.
+**drawnwork** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-In most watch advertisements the time displayed on a watch is 10:10.
+A giraffe can clean its ears with its 21-inch tongue!
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ In most watch advertisements the time displayed on a watch is 10:10.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Start the day with love, spend the day with love, fill the day with love and end the day with love." - Sathya Sai Baba
+"Others have seen what is and asked why. I have seen what could be and asked why not" - Pablo Picasso
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/d/d5/004_Chital_in_Keoladeo_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg](https://upload.wikimedia.org/wikipedia/commons/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**004 Chital in Keoladeo National Park Photo by Giles Laurent.jpg**
+**Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg**
 
-Giles Laurent
+Tisha Mukherjee
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Giles Laurent
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Geography - medium]** Which country inside the United Kingdom does NOT appear on its flag, the Union Jack?
-> Answer: ||Wales||
+**[Art - easy]** Who painted the biblical fresco The Creation of Adam?
+> Answer: ||Michelangelo||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-18T12:01:38Z UTC_
+_Last updated: 2026-12-19T11:31:49Z UTC_
