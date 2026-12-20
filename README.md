@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-19
+# Daily Digest - 2026-12-20
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**drawnwork** - (definition lookup failed: HTTP error response)
+**detrition** *(noun)* - Attrition; erosion by friction
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-A giraffe can clean its ears with its 21-inch tongue!
+Beethoven dipped his head in cold water before he composed.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ A giraffe can clean its ears with its 21-inch tongue!
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Others have seen what is and asked why. I have seen what could be and asked why not" - Pablo Picasso
+"Health is the greatest of all possessions." - Jonathan Swift
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg](https://upload.wikimedia.org/wikipedia/commons/0/09/Watercock_in_Bhigwan_August_2025_by_Tisha_Mukherjee_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg](https://upload.wikimedia.org/wikipedia/commons/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Watercock in Bhigwan August 2025 by Tisha Mukherjee 04.jpg**
+**Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg**
 
-Tisha Mukherjee
+Dietmar Rabich
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Tisha Mukherjee
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Art - easy]** Who painted the biblical fresco The Creation of Adam?
-> Answer: ||Michelangelo||
+**[Entertainment: Video Games - easy]** Which franchise does the creature "Slowpoke" originate from?
+> Answer: ||Pokemon||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-19T11:31:49Z UTC_
+_Last updated: 2026-12-20T11:41:09Z UTC_
