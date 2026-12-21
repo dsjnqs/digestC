@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-20
+# Daily Digest - 2026-12-21
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**detrition** *(noun)* - Attrition; erosion by friction
+**waffed** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Beethoven dipped his head in cold water before he composed.
+A literal translation of a standard traffic sign in China: "Give large space to the festive dog that makes sport in the roadway."
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Beethoven dipped his head in cold water before he composed.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Health is the greatest of all possessions." - Jonathan Swift
+"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop." - Mother Teresa
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg](https://upload.wikimedia.org/wikipedia/commons/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Château de Brissac - Sud Est.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg**
+**Château de Brissac - Sud Est.jpg**
 
-Dietmar Rabich
+JackyM59
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Dietmar Rabich
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Video Games - easy]** Which franchise does the creature "Slowpoke" originate from?
-> Answer: ||Pokemon||
+**[Politics - medium]** Before 2011, "True Capitalist Radio" was known by a different name. What was that name?
+> Answer: ||True Conservative Radio||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-20T11:41:09Z UTC_
+_Last updated: 2026-12-21T14:20:36Z UTC_
