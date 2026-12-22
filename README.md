@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-21
+# Daily Digest - 2026-12-22
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**waffed** - (definition lookup failed: HTTP error response)
+**listable** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-A literal translation of a standard traffic sign in China: "Give large space to the festive dog that makes sport in the roadway."
+Icelanders consume more Coca-Cola per Capita than any other nation.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ A literal translation of a standard traffic sign in China: "Give large space to 
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop." - Mother Teresa
+"Facts are the enemy of truth." - Miguel de Cervantes
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Château de Brissac - Sud Est.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8d/Ch%C3%A2teau_de_Brissac_-_Sud_Est.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Barcelona - Farola Avenida Gaudi.jpg](https://upload.wikimedia.org/wikipedia/commons/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Château de Brissac - Sud Est.jpg**
+**Barcelona - Farola Avenida Gaudi.jpg**
 
-JackyM59
+Selbymay
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ JackyM59
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Politics - medium]** Before 2011, "True Capitalist Radio" was known by a different name. What was that name?
-> Answer: ||True Conservative Radio||
+**[Science: Mathematics - easy]** What is the mathematician Euler's first name?
+> Answer: ||Leonhard||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-21T14:20:36Z UTC_
+_Last updated: 2026-12-22T13:32:26Z UTC_
