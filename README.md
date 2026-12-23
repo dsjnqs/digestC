@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-22
+# Daily Digest - 2026-12-23
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**listable** - (definition lookup failed: HTTP error response)
+**autogyro** *(noun)* - An aircraft in which lift is provided by unpowered rotating wings and thrust is provided by a conventional propeller.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Icelanders consume more Coca-Cola per Capita than any other nation.
+Jupiter is bigger than all the other planets in our solar system combined.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Icelanders consume more Coca-Cola per Capita than any other nation.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Facts are the enemy of truth." - Miguel de Cervantes
+"You are not only responsible for what you say, but also for what you do not say." - Martin Luther
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Barcelona - Farola Avenida Gaudi.jpg](https://upload.wikimedia.org/wikipedia/commons/4/40/Barcelona_-_Farola_Avenida_Gaudi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Barcelona - Farola Avenida Gaudi.jpg**
+**Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg**
 
-Selbymay
+Agnes Monkelbaan
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Selbymay
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Science: Mathematics - easy]** What is the mathematician Euler's first name?
-> Answer: ||Leonhard||
+**[Entertainment: Video Games - medium]** What type of genre is the controversial 2015 game "Hatred"?
+> Answer: ||Shoot 'Em Up||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-22T13:32:26Z UTC_
+_Last updated: 2026-12-23T13:09:51Z UTC_
