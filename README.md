@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-23
+# Daily Digest - 2026-12-24
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**autogyro** *(noun)* - An aircraft in which lift is provided by unpowered rotating wings and thrust is provided by a conventional propeller.
+**maker** *(noun)* - Someone who makes; a person or thing that makes or produces something.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Jupiter is bigger than all the other planets in our solar system combined.
+Over 1000 birds a year die from smashing into windows!
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Jupiter is bigger than all the other planets in our solar system combined.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"You are not only responsible for what you say, but also for what you do not say." - Martin Luther
+"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists." - Eric Hoffer
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg](https://upload.wikimedia.org/wikipedia/commons/a/a6/Amaryllis_%28Hippeastrum%29_18-01-2025._%28actm.%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Phipps Conservatory winter 2015 Broderie Room.jpg](https://upload.wikimedia.org/wikipedia/commons/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04.jpg**
+**Phipps Conservatory winter 2015 Broderie Room.jpg**
 
-Agnes Monkelbaan
+Dllu
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Agnes Monkelbaan
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Video Games - medium]** What type of genre is the controversial 2015 game "Hatred"?
-> Answer: ||Shoot 'Em Up||
+**[Science & Nature - easy]** Which of the following blood vessels carries deoxygenated blood?
+> Answer: ||Pulmonary Artery||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-23T13:09:51Z UTC_
+_Last updated: 2026-12-24T13:18:12Z UTC_
