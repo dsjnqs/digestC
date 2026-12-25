@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-24
+# Daily Digest - 2026-12-25
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**maker** *(noun)* - Someone who makes; a person or thing that makes or produces something.
+**patiences** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Over 1000 birds a year die from smashing into windows!
+Georgia's state motto is "Wisdom, Justice and Moderation."
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Over 1000 birds a year die from smashing into windows!
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists." - Eric Hoffer
+"Change is hardest at the beginning, messiest in the middle and best at the end." - Robin Sharma
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Phipps Conservatory winter 2015 Broderie Room.jpg](https://upload.wikimedia.org/wikipedia/commons/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Phipps Conservatory winter 2015 Broderie Room.jpg**
+**Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg**
 
-Dllu
+Nheyob
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Dllu
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Science & Nature - easy]** Which of the following blood vessels carries deoxygenated blood?
-> Answer: ||Pulmonary Artery||
+**[Entertainment: Music - medium]** Which of these songs from American Idiot: The Musical was a previously unreleased Green Day song?
+> Answer: ||When It's Time||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-24T13:18:12Z UTC_
+_Last updated: 2026-12-25T13:07:20Z UTC_
