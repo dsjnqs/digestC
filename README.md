@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-25
+# Daily Digest - 2026-12-26
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**patiences** - (definition lookup failed: HTTP error response)
+**incubates** *(verb)* - To brood, raise, or maintain eggs, organisms, or living tissue through the provision of ideal environmental conditions.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Georgia's state motto is "Wisdom, Justice and Moderation."
+Your skull is made up of 29 different bones.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Georgia's state motto is "Wisdom, Justice and Moderation."
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Change is hardest at the beginning, messiest in the middle and best at the end." - Robin Sharma
+"Preoccupied with a single leaf you won't see the tree." - Unknown
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg](https://upload.wikimedia.org/wikipedia/commons/c/cc/Saint_Mary_of_the_Assumption_Parish_%28Springboro%2C_Ohio%29_-_stained-glass%2C_Adoration_by_the_Shepherds_detail_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Saint Mary of the Assumption Parish (Springboro, Ohio) - stained-glass, Adoration by the Shepherds detail 2.jpg**
+**021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg**
 
-Nheyob
+Giles Laurent
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Nheyob
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Music - medium]** Which of these songs from American Idiot: The Musical was a previously unreleased Green Day song?
-> Answer: ||When It's Time||
+**[Entertainment: Video Games - easy]** In Counter-Strike: Global Offensive, what's the rarity of discontinued skins called?
+> Answer: ||Contraband||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-25T13:07:20Z UTC_
+_Last updated: 2026-12-26T12:29:44Z UTC_
