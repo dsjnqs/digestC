@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-26
+# Daily Digest - 2026-12-27
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**incubates** *(verb)* - To brood, raise, or maintain eggs, organisms, or living tissue through the provision of ideal environmental conditions.
+**taros** *(noun)* - Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Your skull is made up of 29 different bones.
+Every year 4 people in the UK die putting their trousers on.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Your skull is made up of 29 different bones.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Preoccupied with a single leaf you won't see the tree." - Unknown
+"It's your life-but only if you make it so." - Eleanor Roosevelt
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg](https://upload.wikimedia.org/wikipedia/commons/9/99/021_Wild_Baby_Alpine_Ibex_Creux_du_Van_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![A Meat Stall with the Holy Family Giving Alms - Pieter Aertsen - Google Cultural Institute.jpg](https://upload.wikimedia.org/wikipedia/commons/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**021 Wild Baby Alpine Ibex Creux du Van Photo by Giles Laurent.jpg**
+**A Meat Stall with the Holy Family Giving Alms - Pieter Aertsen - Google Cultural Institute.jpg**
 
-Giles Laurent
+Pieter Aertsen
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Giles Laurent
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Video Games - easy]** In Counter-Strike: Global Offensive, what's the rarity of discontinued skins called?
-> Answer: ||Contraband||
+**[Entertainment: Music - medium]** Iconic cartoon character Mickey Mouse made his onscreen debut in what year?
+> Answer: ||1928||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-26T12:29:44Z UTC_
+_Last updated: 2026-12-27T12:43:13Z UTC_
