@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-27
+# Daily Digest - 2026-12-28
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**taros** *(noun)* - Colocasia esculenta, raised as a food primarily for its corm, which distantly resembles potato.
+**rijsttafel** *(noun)* - A large meal originating in colonial Indonesia composed of many different dishes with rice as the main ingredient; several side-dishes such as krupuk, acar and serundeng are served.
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Every year 4 people in the UK die putting their trousers on.
+The average American looks at eight houses before buying one.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Every year 4 people in the UK die putting their trousers on.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"It's your life-but only if you make it so." - Eleanor Roosevelt
+"It is the power of thought that gives man power over nature." - Hans Christian Andersen
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![A Meat Stall with the Holy Family Giving Alms - Pieter Aertsen - Google Cultural Institute.jpg](https://upload.wikimedia.org/wikipedia/commons/4/46/A_Meat_Stall_with_the_Holy_Family_Giving_Alms_-_Pieter_Aertsen_-_Google_Cultural_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![SnowyOwlAmericanBlackDuck.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f1/SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**A Meat Stall with the Holy Family Giving Alms - Pieter Aertsen - Google Cultural Institute.jpg**
+**SnowyOwlAmericanBlackDuck.jpg**
 
-Pieter Aertsen
+Chuck Homler d/b/a Focus On Wildlife
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Pieter Aertsen
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Music - medium]** Iconic cartoon character Mickey Mouse made his onscreen debut in what year?
-> Answer: ||1928||
+**[Entertainment: Film - hard]** What was the name of the planet in "Aliens"?
+> Answer: ||LV-426||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-27T12:43:13Z UTC_
+_Last updated: 2026-12-28T15:40:09Z UTC_
