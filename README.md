@@ -1,11 +1,11 @@
-# Daily Digest - 2026-12-28
+# Daily Digest - 2026-12-29
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**rijsttafel** *(noun)* - A large meal originating in colonial Indonesia composed of many different dishes with rice as the main ingredient; several side-dishes such as krupuk, acar and serundeng are served.
+**codens** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-The average American looks at eight houses before buying one.
+“Lassie” was played by a group of male dogs; the main one was named Pal.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ The average American looks at eight houses before buying one.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"It is the power of thought that gives man power over nature." - Hans Christian Andersen
+"The difference between winning and losing is most often not quitting." - Walt Disney
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![SnowyOwlAmericanBlackDuck.jpg](https://upload.wikimedia.org/wikipedia/commons/f/f1/SnowyOwlAmericanBlackDuck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Palenis December 2021-1.jpg](https://upload.wikimedia.org/wikipedia/commons/4/44/Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**SnowyOwlAmericanBlackDuck.jpg**
+**Palenis December 2021-1.jpg**
 
-Chuck Homler d/b/a Focus On Wildlife
+Alvesgaspar
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Chuck Homler d/b/a Focus On Wildlife
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Film - hard]** What was the name of the planet in "Aliens"?
-> Answer: ||LV-426||
+**[Science & Nature - medium]** Where did the Great Storm of 1987 make landfall at, first?
+> Answer: ||Cornwall||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-28T15:40:09Z UTC_
+_Last updated: 2026-12-29T14:37:05Z UTC_
