@@ -1,11 +1,13 @@
-# Daily Digest - 2026-12-29
+# Daily Digest - 2026-12-30
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**codens** - (definition lookup failed: HTTP error response)
+**serendipity** *(noun)* - the occurrence of finding pleasant things by chance
+
+_(Live lookup failed: Timeout was reached - showing a fallback word.)_
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +16,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-“Lassie” was played by a group of male dogs; the main one was named Pal.
+Orville Wright was involved in the first aircraft accident. His passenger, a Frenchman, was killed.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +25,7 @@ _Something true, interesting, or surprising._
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"The difference between winning and losing is most often not quitting." - Walt Disney
+"Failure is feedback. Learn from it and move on." - Jack Butcher
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +34,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Palenis December 2021-1.jpg](https://upload.wikimedia.org/wikipedia/commons/4/44/Palenis_December_2021-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg](https://upload.wikimedia.org/wikipedia/commons/8/8c/Vitoria_-_Parque_de_Ol%C3%A1rizu_-_Niebla_y_cencellada_-BT-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Palenis December 2021-1.jpg**
+**Vitoria - Parque de Olárizu - Niebla y cencellada -BT- 01.jpg**
 
-Alvesgaspar
+Basotxerri
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +47,8 @@ Alvesgaspar
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Science & Nature - medium]** Where did the Great Storm of 1987 make landfall at, first?
-> Answer: ||Cornwall||
+**[Science & Nature - medium]** What part of the brain takes its name from the Greek for seahorse?
+> Answer: ||Hippocampus||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +65,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2026-12-29T14:37:05Z UTC_
+_Last updated: 2026-12-30T13:43:12Z UTC_
