@@ -1,11 +1,11 @@
-# Daily Digest - 2027-01-01
+# Daily Digest - 2027-01-02
 
 _A daily digest, refreshed automatically once a day._
 
 ## 📖 Word of the Day
 _A vocabulary word, expression, or piece of language worth learning._
 
-**ineffective** *(adjective)* - Not having the desired effect; ineffectual
+**uncinariases** - (definition lookup failed: HTTP error response)
 
 **Source:** [Random Word API + Free Dictionary API](https://dictionaryapi.dev/)
 
@@ -14,7 +14,7 @@ _A vocabulary word, expression, or piece of language worth learning._
 ## 💡 Fact of the Day
 _Something true, interesting, or surprising._
 
-Nutmeg is extremely poisonous if injected intravenously.
+Peanuts actually grow underground, as opposed to nuts like walnuts, almonds, etc. that grow on trees (and are sometimes referred to as "tree nuts"). Peanuts, along with beans and peas, belong to the single plant family, Leguminosae. Legumes are edible seeds enclosed in pods.
 
 **Source:** [Useless Facts API](https://uselessfacts.jsph.pl/)
 
@@ -23,7 +23,7 @@ Nutmeg is extremely poisonous if injected intravenously.
 ## 💬 Quote of the Day
 _A quote - inspirational, funny, or philosophical._
 
-"Most people achieved their greatest success one step beyond what looked like their greatest failure." - Brian Tracy
+"The less people know, the more stubbornly they know it." - Osho
 
 **Source:** [ZenQuotes API](https://zenquotes.io/)
 
@@ -32,11 +32,11 @@ _A quote - inspirational, funny, or philosophical._
 ## 🌌 Image of the Day
 _Wikipedia's Picture of the Day._
 
-![Porto Covo January 2014-10a.jpg](https://upload.wikimedia.org/wikipedia/commons/6/68/Porto_Covo_January_2014-10a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
+![Cooper's hawk in Prospect Park (22513).jpg](https://upload.wikimedia.org/wikipedia/commons/3/3f/Cooper%27s_hawk_in_Prospect_Park_%2822513%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original)
 
-**Porto Covo January 2014-10a.jpg**
+**Cooper's hawk in Prospect Park (22513).jpg**
 
-Alvesgaspar
+Rhododendrites
 
 **Source:** [Wikipedia Picture of the Day (Wikimedia REST API)](https://en.wikipedia.org/wiki/Main_Page)
 
@@ -45,8 +45,8 @@ Alvesgaspar
 ## 🧠 Trivia of the Day
 _A quick knowledge challenge._
 
-**[Entertainment: Music - easy]** From which country did the song "Gangnam Style" originate from?
-> Answer: ||South Korea||
+**[Entertainment: Television - hard]** In the TV Show "Donkey Kong Country", which episode did the song "Eddie, Let Me Go Back To My Home" play in?
+> Answer: ||It's a Wonderful Life||
 
 **Source:** [Open Trivia Database](https://opentdb.com/)
 
@@ -63,4 +63,4 @@ _(Live lookup failed: unknown error - check back tomorrow.)_
 
 ---
 
-_Last updated: 2027-01-01T14:33:38Z UTC_
+_Last updated: 2027-01-02T13:04:39Z UTC_
